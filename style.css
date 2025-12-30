@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #fff3e6;
+}
+
+.container {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.screen {
+  display: none;
+  height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+  animation: fade 0.5s ease;
+}
+
+.screen.active {
+  display: block;
+}
+
+h1 {
+  font-size: 48px;
+  color: #d4a017;
+}
+
+h2 {
+  color: #5a3e36;
+}
+
+p {
+  font-size: 18px;
+  color: #555;
+}
+
+button {
+  margin-top: 30px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #e63946;
+  color: white;
+  font-size: 16px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  margin-top: 40px;
+}
+
+.card.pink {
+  background: #ffd6e0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+.final h1 {
+  color: #c1121f;
+}
+
+@keyframes fade {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
